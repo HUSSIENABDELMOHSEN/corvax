@@ -1,0 +1,25 @@
+{
+  "name": "corvax-business-platform-frontend",
+  "private": true,
+  "version": "1.0.0-agreement-completion-rc27.4",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "7.18.1",
+    "typescript": "latest",
+    "vite": "latest",
+    "zustand": "5.0.8"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "product": "CORVAX — The Core Business Platform",
+  "version": "1.0.0-agreement-completion-rc27.3",
+  "migration_head": "e18800000001",
+  "release_type": "AGREEMENT_COMPLETION_RC27_1_VERIFIED_BASELINE",
+  "frontend_modules": 1808,
+  "npm_vulnerabilities": 0,
+  "files": 470,
+  "go_live_status": "BLOCKED_PENDING_EXTERNAL_EVIDENCE_AND_SIGNOFF"
+}
